@@ -1,5 +1,4 @@
 # Resources
-***
 1. User Authentication
 2. School list
 3. Student list
